@@ -8,12 +8,10 @@
 
 ## What it does
 
-- **Explore 24 keys** — twelve major and twelve minor scales on an interactive two-octave piano.
-- **Filter by notes** — find every key that contains the notes you pick.
-- **Read the mood** — a short character description for each key.
+- **Find scales from notes** — choose the notes you want to include and EasyChord finds the matching scales.
+- **Read the scale mood** — a short character description for each scale.
 - **Generate progressions** — random diatonic progressions you can edit chord by chord.
 - **Hear it** — play the progression back with a polyphonic synth.
-- **Works on mobile** — responsive layout with a single-octave keyboard and larger touch targets.
 
 ## Credits
 

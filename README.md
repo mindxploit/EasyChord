@@ -2,7 +2,7 @@
 
 > A tool for musicians to learn musical scales and generate chord progressions.
 
-[Live demo →](https://mindxploit.github.io/EasyChord/)
+[Try it](https://mindxploit.github.io/EasyChord/)
 
 ![EasyChord](docs/screenshot.png)
 

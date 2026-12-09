@@ -14,3 +14,7 @@
 - **Generate progressions** — random diatonic progressions you can edit chord by chord.
 - **Hear it** — play the progression back with a polyphonic synth.
 - **Works on mobile** — responsive layout with a single-octave keyboard and larger touch targets.
+
+## Credits
+
+Key descriptions are inspired by Christian Schubart's *Ideen zu einer Ästhetik der Tonkunst* (1806), a classic — and delightfully dramatic — take on musical key characteristics.

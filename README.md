@@ -15,4 +15,4 @@
 
 ## Credits
 
-Key descriptions are inspired by Christian Schubart's [*Ideen zu einer Ästhetik der Tonkunst*](https://www.gutenberg.org/ebooks/79254) (1806), a classic and delightfully dramatic take on musical key characteristics.
+Key descriptions are inspired by [Christian Schubart](https://en.wikipedia.org/wiki/Christian_Friedrich_Daniel_Schubart)'s [*Ideen zu einer Ästhetik der Tonkunst*](https://www.gutenberg.org/ebooks/79254) (1806), a classic and delightfully dramatic take on musical key characteristics.

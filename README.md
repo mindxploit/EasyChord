@@ -8,11 +8,11 @@
 
 ## What it does
 
-- **Find scales from notes** — choose the notes you want to include and EasyChord finds the matching scales.
-- **Read the scale mood** — a short character description for each scale.
-- **Generate progressions** — random diatonic progressions you can edit chord by chord.
-- **Hear it** — play the progression back with a polyphonic synth.
+- **Find scales from notes**: choose the notes you want to include and EasyChord finds the matching scales.
+- **Read the scale mood**: a short character description for each scale.
+- **Generate progressions**: random diatonic progressions you can edit chord by chord.
+- **Hear it**: play the progression back with a polyphonic synth.
 
 ## Credits
 
-Key descriptions are inspired by Christian Schubart's *Ideen zu einer Ästhetik der Tonkunst* (1806), a classic — and delightfully dramatic — take on musical key characteristics.
+Key descriptions are inspired by Christian Schubart's [*Ideen zu einer Ästhetik der Tonkunst*](https://www.gutenberg.org/ebooks/79254) (1806), a classic and delightfully dramatic take on musical key characteristics.
